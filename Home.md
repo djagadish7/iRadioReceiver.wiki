@@ -9,7 +9,7 @@ I have handpicked a few stream URLs and put them into a resource text file named
 
 Tomcat hosts the service on Pi. I use my mobile to select the station, play/stop, hop stations and change the volume.
 The page can be accessed using the IP address of the Pi by being on the same network. 
-For example- "http://<IP Address>:8080/iRadio-0.1.0/" 
+For example- "http://192.168.1.10:8080/iRadio-0.1.0/" 
 
 Installation
 ---------------
